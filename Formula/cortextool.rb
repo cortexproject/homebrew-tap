@@ -1,8 +1,8 @@
 class Cortextool < Formula
   desc "CLI tool to interact with Cortex and manage configurations"
   homepage "https://github.com/cortexproject/cortex-tools"
-  url "https://github.com/cortexproject/cortex-tools/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "551ca40e29e008b0364c9ae7000c3f0417e0176a0c32412a3e98cb95d07f4342"
+  url "https://github.com/cortexproject/cortex-tools/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "c01a4e0b6667b39b9009d4ab74cf1ddb035df7f5d5598497bfb79daa1a6d2a5c"
   license "Apache-2.0"
   head "https://github.com/cortexproject/cortex-tools.git", branch: "main"
 
